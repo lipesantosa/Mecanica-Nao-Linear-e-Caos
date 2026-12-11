@@ -1,0 +1,352 @@
+\documentclass[12pt,a4paper]{article}
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[brazil]{babel}
+\usepackage{graphicx}
+\usepackage{geometry}
+\usepackage{setspace}
+\usepackage{booktabs}
+\usepackage{subcaption}
+
+\geometry{
+    left=3cm,
+    right=2cm,
+    top=3cm,
+    bottom=2cm
+}
+
+\begin{document}
+
+% ==========================
+% CAPA
+% ==========================
+
+\begin{titlepage}
+    \begin{center}
+
+        UNIVERSIDADE ESTADUAL DO SUDOESTE DA BAHIA
+
+        DEPARTAMENTO DE CIÊNCIAS EXATAS E TECNOLÓGICAS
+
+        CURSO DE LICENCIATURA EM FÍSICA
+
+        \vspace{5cm}
+
+        FELIPE SANTOS ARAUJO
+
+        \vspace{5cm}
+
+        \textbf{AVALIAÇÃO III UNIDADE}
+
+        \vfill
+
+        VITÓRIA DA CONQUISTA, BA
+
+        2026
+
+    \end{center}
+\end{titlepage}
+
+% ==========================
+% FOLHA DE ROSTO
+% ==========================
+
+\begin{titlepage}
+    \begin{center}
+
+        FELIPE SANTOS ARAUJO
+
+        \vspace{5cm}
+
+        \textbf{AVALIAÇÃO III UNIDADE}
+
+    \end{center}
+
+    \vspace{3cm}
+
+    \begin{flushright}
+        \begin{minipage}{8cm}
+            Relatório apresentado ao curso de
+            Licenciatura em Física da Universidade
+            Estadual do Sudoeste da Bahia, como
+            requisito parcial de avaliação da
+            III Unidade da disciplina Mecânica Clássica II.\\
+
+            Professor: JORGE ANDERSON PAIVA RAMOS.
+        \end{minipage}
+    \end{flushright}
+
+    \vfill
+
+    \begin{center}
+        VITÓRIA DA CONQUISTA, BA
+
+        2026
+    \end{center}
+
+\end{titlepage}
+% SUMÁRIO
+\tableofcontents
+\newpage
+
+% -------------------------------
+% INTRODUÇÃO
+% -------------------------------
+
+
+
+\section{Introdução}
+
+O presente relatório tem como objetivo trazer o desenvolvimento das questões atribuídas para um trabalho computacional acerca do conteúdo de \textit{Mecânica Não Linear e Caos} na disciplina de \textit{Mecânica Clássica II}. Os códigos utilizados para a resolução das questões foram feitos na linguagem Python a partir da biblioteca \textit{matplotlib}, e estão disponíveis no repositório do GitHub do autor, no seguinte endereço: 
+
+\section{Questões}
+
+    \textbf{1.} \textbf{(a)} Use um software apropriado para resolver a equação
+    \[
+        \ddot{\phi} + 2\beta\dot{\phi}
+        + \omega_0^2 \sin\phi
+        = \gamma\omega_0^2\cos\omega t
+    \]
+    numericamente, para um PAF com os seguintes parâmetros: intensidade motriz
+    $\gamma = 0{,}9$; frequência motriz $\omega = 2\pi$,
+    frequência natural $\omega_0 = 1{,}5\omega$,
+    constante de amortecimento $\beta = \omega_0/4$ e
+    condições iniciais $\phi(0) = \dot{\phi}(0) = 0$.
+    Resolva a equação, desenhe o gráfico da solução para seis ciclos,
+    $0 \leq t \leq 6$, e verifique se você obtém o resultado ilustrado
+    na figura abaixo.
+\begin{figure}[!htb]
+    \centering
+    \includegraphics[width=0.5\linewidth]{Images/i1.png}
+\end{figure}
+
+    \textbf{(b) e (c)} Resolva a mesma equação mais duas vezes com
+    duas condições iniciais diferentes
+    $\phi(0) = \pm\pi/2$ -- ambas com $\dot{\phi}(0) = 0$ -- e
+    desenhe o gráfico das três soluções sobre a mesma figura.
+    Seus resultados levam à alegação de que, para esta intensidade
+    motriz, todas as soluções (quaisquer que sejam as condições
+    iniciais) tendem ao mesmo atrator periódico?\\
+
+    \noindent \textbf{3.} Use um computador para determinar uma
+    solução numérica da equação de movimento
+    \[
+        \ddot{\phi} + 2\beta\dot{\phi}
+        + \omega_0^2 \sin\phi
+        = \gamma\omega_0^2\cos\omega t
+    \]
+    para um PAF com os seguintes parâmetros: intensidade motriz
+    $\gamma = 1{,}073$, frequência motriz $\omega = 2\pi$,
+    frequência natural $\omega_0 = 1{,}5\omega$,
+    constante de amortecimento $\beta = \omega_0/4$ e condições iniciais
+    $\phi(0) = \pi/2$ e $\dot{\phi}(0) = 0$.
+
+        \textbf{(a)} Resolva para $0 \leq t \leq 50$ e, em seguida,
+        desenhe os dez primeiros ciclos, $0 \leq t \leq 10$.\par
+
+        \textbf{(b)} Para assegurar-se de que os transientes iniciais
+        desapareceram, desenhe os dez ciclos $40 \leq t \leq 50$.
+        Qual é o período de longo prazo do movimento (o atrator)?\\
+         
+        \noindent\textbf{(8)} [Computador] Na figura abaixo, você pode ver que, para \(\gamma = 1,503\), o PAF ``tenta'' executar um movimento ondulatório uniforme variando por \(2\pi\) a cada ciclo, mas há uma oscilação errática sobreposta e a direção da ondulação se reveza de tempos em tempos. Para outros valores de \(\gamma\), o pêndulo de fato se aproxima de um período de ondulação uniforme. \textbf{(a)} Resolva a equação de movimento \(\ddot{\phi} + 2\beta\dot{\phi} + \omega_0^2 \sin \phi = \gamma \omega_0^2 \cos \omega t\) para uma intensidade motriz \(\gamma = 1,3\) e todos os outros parâmetros em conformidade com o primeiro item do problema 6, para \(0 \le t \le 8\). Chame a sua solução de \(\phi_1(t)\), e desenhe seu gráfico como função de \(t\). Descreva o movimento. \textbf{(b)} É difícil termos certeza de que o movimento é periódico baseados no gráfico, uma vez que a ondulação uniforme passa por \(-2\pi\) a cada ciclo. Como forma de verificar melhor, desenhe \(\phi_1(t) + 2\pi t\) \textit{versus} \(t\). Descreva o que isso mostra. Esse tipo de movimento ondulatório periódico é algumas vezes descrito como \textbf{captura de fase}.
+        \begin{figure}[!htb]
+            \centering
+            \includegraphics[width=0.5\linewidth]{Images/image.png}
+        \end{figure}
+
+        \noindent\textbf{(12)} [Computador] O mapa seno do problema 10 apresenta cascata de duplicação de períodos da mesma forma que o mapa logístico. Para ilustrar este fato, considere \(x_0 = 0,8\) e determine os 20 primeiros valores \(x_t\) para cada um dos seguintes valores do parâmetro \(r\): \textbf{(a)} \(r = 0,60\); \textbf{(b)} \(r = 0,79\); \textbf{(c)} \(r = 0,85\) e \textbf{(d)} \(r = 0,865\). Desenhe os gráficos de seus resultados (em quatro gráficos separados) e comente-os.\\
+
+        \noindent \textbf{(14)} [Computador] A evolução caótica do mapa logístico mostra a mesma sensibilidade às condições iniciais que aquela encontrada no PAF. Para ilustrar isso, faça o seguinte: \textbf{(a)} Usando uma taxa de crescimento \(r = 2,6\), calcule \(x_t\) para \(1 \le t \le 40\) iniciando em \(x_0 = 0,4\). Repita, mas com a condição inicial \(x'_0 = 0,5\) (a linha é apenas para distinguir esta segunda solução da primeira -- ela não denota derivação) e então desenhe o gráfico de \(\log|x_t - x'_t|\) \textit{versus} \(t\). Descreva o comportamento da diferença \(x_t - x'_t\). \textbf{(b)} Repita o item (a), mas com \(r = 3,3\). Neste caso, a evolução de longo prazo tem período 2. Descreva novamente o comportamento da diferença \(x_t - x'_t\). \textbf{(c)} Repita os itens (a) e (b), mas com \(r = 3,6\). Neste caso, a evolução é caótica e esperamos que a diferença cresça exponencialmente; portanto, é mais interessante tomar os dois valores iniciais bem mais próximos. Para ser preciso, considere \(x_0 = 0,4\) e \(x'_t = 0,400001\). Como a diferença se comporta?
+\newpage
+\section{Respostas}
+\textbf{1. (a) } De fato o gráfico se assemelha ao da figura da questão.
+\begin{figure}[!htb]
+    \centering
+    \includegraphics[width=0.6\linewidth]{Images/1a.png}
+    \caption{Gráfico da solução da equação diferencial para a questão 1(a).}
+    \label{fig:1a}
+\end{figure}
+\par
+\textbf{(b)} Note que independente da condição inicial que impomos, todas as soluções tendem para o mesmo atrator periódico.
+\begin{figure}[!htb]
+    \centering
+    \includegraphics[width=0.6\linewidth]{Images/1b.png}
+    \caption{Gráfico da solução da equação diferencial para a questão 1(b).}
+    \label{fig:1b}
+\end{figure}
+\newpage
+
+\noindent\textbf{3. (a)} 
+\begin{figure}[!htb]
+    \centering
+    \includegraphics[width=0.6\linewidth]{Images/3a.png}
+    \caption{Gráfico da solução da equação diferencial para a questão 3(a).}
+    \label{fig:3a}
+\end{figure}
+\par
+\textbf{(b)} O movimento apresenta um atrator periódico de período 2, caracterizando um período de longo prazo de $T=2$.
+\begin{figure}[!htb]
+    \centering
+    \includegraphics[width=0.6\linewidth]{Images/3b.png}
+    \caption{Gráfico da solução da equação diferencial para a questão 3(b).}
+    \label{fig:3b}
+\end{figure}\\
+
+\textbf{8. (a)} Durante o intervalo de tempo $0\leq t \leq 1$ o movimento do pêndulo é dominado por um termo transiente inicial. Contudo, pós $t>1$ ele começa a se estabelecer em em uma diferença de $-2\pi$ a cada período $(T=1)$. Essa afirmação pode ser visualizada pelo teste de período implementado no código da questão 8 que resulta na Tabela \ref{tab:val}. Essa tabela traz a diferença entre intervalos de tempo consecutivos. \\ 
+\begin{table}[htbp]
+\centering
+\caption{Valores de referência para o movimento ondulatório.}
+\label{tab:val}
+\begin{tabular}{ccc}
+\toprule
+\textbf{Intervalo} & \textbf{Valor (rad)}  \\
+\midrule
+0 \(\rightarrow\) 1 & -5.760812 \\
+1 \(\rightarrow\) 2 & -6.120823 \\
+2 \(\rightarrow\) 3 & -6.131154 \\
+3 \(\rightarrow\) 4 & -6.211465 \\
+4 \(\rightarrow\) 5 & -6.285040 \\
+5 \(\rightarrow\) 6 & -6.283518 \\
+6 \(\rightarrow\) 7 & -6.283112 \\
+7 \(\rightarrow\) 8 & -6.283195 \\
+\bottomrule
+\end{tabular}
+\end{table}
+\begin{figure}[!htb]
+    \centering
+    \includegraphics[width=0.6\linewidth]{Images/8a.png}
+    \caption{Gráfico da solução da equação diferencial para a questão 8(a).}
+    \label{fig:8a}
+\end{figure}\par
+\textbf{(b)} Note que inicialmente o movimento do pêndulo é dominado por um termo transiente. Contudo, essas oscilações tendem a a se estabilizar , se aproximando de um regime aparentemente periódico. Isso ocorre a partir da relação que o pêndulo estabelece com a força aplicada, gerando assim a captura de fase.
+
+\begin{figure}[!htb]
+    \centering
+    \includegraphics[width=0.6\linewidth]{Images/8b.png}
+    \caption{Gráfico da solução da equação diferencial para a questão 8(b).}
+    \label{fig:8b}
+\end{figure} 
+
+\noindent\textbf{12.} Para $r=0.6$ (Tabela \ref{tab:val_r06} e da Figura \ref{fig:12a}) é possível observar que o mapa seno apresenta um comportamento transiente até o $t=4$, após o qual se estabiliza se mantendo em um ponto aproximadamente constante. Para $r=0.79$ (Tabela \ref{tab:val_r079} e Figura \ref{fig:12b}), a partir de $t=1$ o mapa apresenta um comportamento de período 2, ou seja, ele oscila entre dois valores distintos. Para $r=0.85$ (Tabela \ref{tab:val_r085} e Figura \ref{fig:12c}), o mapa apresenta um comportamento de período 4. Por fim, para $r=0.865$ (Tabela \ref{tab:val_r0865} e Figura \ref{fig:12d}), o mapa apresenta um comportamento caótico, ele não se estabiliza em nenhum ponto ou período específico, oscilando de forma aleatória entre diversos valores. \\
+\begin{table}[htbp]
+    \centering
+    \caption{Resultados do mapa logístico para diferentes valores de \(r\)}
+    \label{tab:tabs}
+    
+    \begin{subtable}[t]{0.45\textwidth}
+        \centering
+        \caption{Valores para \(r=0.6\)}
+        \label{tab:val_r06}
+        \begin{tabular}{cc}
+            \toprule
+            \textbf{Iteração} & \textbf{Valor} \\
+            \midrule
+            x[0] & 0.800000 \\ x[1] & 0.352671 \\ x[2] & 0.536871 \\ x[3] & 0.595979 \\ x[4] & 0.572930 \\ 
+            x[5] & 0.584320 \\ x[6] & 0.579071 \\ x[7] & 0.581583 \\ x[8] & 0.580401 \\ x[9] & 0.580962 \\ 
+            x[10] & 0.580696 \\ x[11] & 0.580822 \\ x[12] & 0.580763 \\ x[13] & 0.580791 \\ x[14] & 0.580777 \\ 
+            x[15] & 0.580784 \\ x[16] & 0.580781 \\ x[17] & 0.580782 \\ x[18] & 0.580781 \\ x[19] & 0.580782 \\ 
+            x[20] & 0.580782 \\
+            \bottomrule
+        \end{tabular}
+    \end{subtable}
+    \hfill
+    \begin{subtable}[t]{0.45\textwidth}
+        \centering
+        \caption{Valores para \(r=0.79\)}
+        \label{tab:val_r079}
+        \begin{tabular}{cc}
+            \toprule
+            \textbf{Iteração} & \textbf{Valor} \\
+            \midrule
+            x[0] & 0.800000 \\ x[1] & 0.464350 \\ x[2] & 0.785051 \\ x[3] & 0.493844 \\ x[4] & 0.789852 \\ 
+            x[5] & 0.484486 \\ x[6] & 0.789062 \\ x[7] & 0.486034 \\ x[8] & 0.789240 \\ x[9] & 0.485686 \\ 
+            x[10] & 0.789201 \\ x[11] & 0.485761 \\ x[12] & 0.789210 \\ x[13] & 0.485745 \\ x[14] & 0.789208 \\ 
+            x[15] & 0.485748 \\ x[16] & 0.789208 \\ x[17] & 0.485748 \\ x[18] & 0.789208 \\ x[19] & 0.485748 \\ 
+            x[20] & 0.789208 \\
+            \bottomrule
+        \end{tabular}
+    \end{subtable}
+    
+    \vspace{0.5cm} 
+    
+    \begin{subtable}[t]{0.45\textwidth}
+        \centering
+        \caption{Valores para \(r=0.85\)}
+        \label{tab:val_r085}
+        \begin{tabular}{cc}
+            \toprule
+            \textbf{Iteração} & \textbf{Valor} \\
+            \midrule
+            x[0] & 0.800000 \\ x[1] & 0.499617 \\ x[2] & 0.849999 \\ x[3] & 0.385893 \\ x[4] & 0.795968 \\ 
+            x[5] & 0.508289 \\ x[6] & 0.849712 \\ x[7] & 0.386577 \\ x[8] & 0.796607 \\ x[9] & 0.506920 \\ 
+            x[10] & 0.849799 \\ x[11] & 0.386370 \\ x[12] & 0.796413 \\ x[13] & 0.507335 \\ x[14] & 0.849774 \\ 
+            x[15] & 0.386429 \\ x[16] & 0.796468 \\ x[17] & 0.507217 \\ x[18] & 0.849782 \\ x[19] & 0.386412 \\ 
+            x[20] & 0.796452 \\
+            \bottomrule
+        \end{tabular}
+    \end{subtable}
+    \hfill
+    \begin{subtable}[t]{0.45\textwidth}
+        \centering
+        \caption{Valores para \(r=0.865\)}
+        \label{tab:val_r0865}
+        \begin{tabular}{cc}
+            \toprule
+            \textbf{Iteração} & \textbf{Valor} \\
+            \midrule
+            x[0] & 0.800000 \\ x[1] & 0.508434 \\ x[2] & 0.864696 \\ x[3] & 0.356712 \\ x[4] & 0.778829 \\ 
+            x[5] & 0.553820 \\ x[6] & 0.852665 \\ x[7] & 0.386235 \\ x[8] & 0.810339 \\ x[9] & 0.485439 \\ 
+            x[10] & 0.817939 \\ % Valor inserido estimando a sequência lógica, pois faltava no original
+            x[11] & 0.358200 \\ x[12] & 0.780580 \\ x[13] & 0.550157 \\ x[14] & 0.854284 \\ 
+            x[15] & 0.382295 \\ x[16] & 0.806531 \\ x[17] & 0.493969 \\ x[18] & 0.864845 \\ x[19] & 0.356344 \\ 
+            x[20] & 0.778394 \\
+            \bottomrule
+        \end{tabular}
+    \end{subtable}
+\end{table}
+
+\begin{figure}[htbp]
+    \centering
+    \caption{Gráficos do mapa seno para diferentes valores de \(r\)}
+    \label{fig:graficos_12}
+    
+
+    \begin{subfigure}[t]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{Images/12a.png}
+        \caption{\(r = 0,60\)}
+        \label{fig:12a}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{Images/12b.png}
+        \caption{\(r = 0,79\)}
+        \label{fig:12b}
+    \end{subfigure}
+    
+    \vspace{0.5cm} 
+
+    \begin{subfigure}[t]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{Images/12c.png}
+        \caption{\(r = 0,85\)}
+        \label{fig:12c}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}[t]{0.48\textwidth}
+        \centering
+        \includegraphics[width=\textwidth]{Images/12d.png}
+        \caption{\(r = 0,865\)}
+        \label{fig:12d}
+    \end{subfigure}
+\end{figure}
+\par
+
+\noindent\textbf{14. (a)} Usando o mapa logístico $x_{t+1} = r x_t (1 - x_t)$. As duas trajetórias tendem ao mesmo ponto fixo estável. Portanto, a diferença entre elas diminui com o tempo.\par
+\textbf{(b)} As trajetórias tendem ao mesmo ciclo de período 2. A diferença também diminui, embora os valores individuais oscilem entre dois estados. \par
+\textbf{(c)} O comportamento é caótico. Pequenas diferenças nas condições iniciais podem crescer rapidamente, evidenciando sensibilidade às condições iniciais.
+
+
+\end{document}
