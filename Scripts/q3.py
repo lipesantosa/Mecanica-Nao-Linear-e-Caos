@@ -97,21 +97,21 @@ dt = t[1] - t[0]
 phi = sol.y[0]
 v = sol.y[1]
 
-# # Period Test
-# for periodo in [1, 2, 3, 4]:
+# Period Test
+for periodo in [1, 2, 3, 4]:
 
-#     n = round(periodo/dt)
+    n = round(periodo/dt)
 
-#     indices = np.where((t >= 40) & (t <= 50-periodo))[0]
+    indices = np.where((t >= 40) & (t <= 50-periodo))[0]
 
-#     erro_phi = np.max(
-#         np.abs(phi[indices+n] - phi[indices])
-#     )
+    erro_phi = np.max(
+        np.abs(phi[indices+n] - phi[indices])
+    )
 
-#     erro_v = np.max(
-#         np.abs(v[indices+n] - v[indices])
-#     )
+    erro_v = np.max(
+        np.abs(v[indices+n] - v[indices])
+    )
 
-#     print(f"\nPeriodo testado: {periodo}")
-#     print(f"Erro em phi: {erro_phi:.6e}")
-#     print(f"Erro em velocidade: {erro_v:.6e}")
+    print(f"\nPeriodo testado: {periodo}")
+    print(f"Erro em phi: {erro_phi:.6e}")
+    print(f"Erro em velocidade: {erro_v:.6e}")

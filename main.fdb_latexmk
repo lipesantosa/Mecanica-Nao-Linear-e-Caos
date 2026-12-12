@@ -1,5 +1,5 @@
 # Fdb version 4
-["pdflatex"] 1796984546.96001 "d:/Documentos/Mecanica-Nao-Linear-e-Caos/main.tex" "main.pdf" "main" 1796984548.55878 0
+["pdflatex"] 1797073844.19168 "d:/Documentos/Mecanica-Nao-Linear-e-Caos/main.tex" "main.pdf" "main" 1797073846.22153 0
   "C:/Users/macha/AppData/Local/MiKTeX/fonts/map/pdftex/pdftex.map" 1786970013 121421 986c656c18d5dae14116b93751df729f ""
   "C:/Users/macha/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/ecbx1200.pk" 1796915202 31952 1315eaad2c9c44ea5d1afcccc56ef0e9 ""
   "C:/Users/macha/AppData/Local/MiKTeX/fonts/pk/ljfour/jknappen/ec/dpi600/ecbx1728.pk" 1796915201 49100 02e70ee79b9ec959d48e5b5bc33b7f8c ""
@@ -76,10 +76,10 @@
   "Images/8b.png" 1796915048 58653 5f2e56e60540c8d3d3c181216e89a3a7 ""
   "Images/i1.png" 1796915048 23980 cee443aee5be1afe30184fd5ab6defd8 ""
   "Images/image.png" 1796915048 29833 1833fe73beb93d8eb5a6a1990ffa45db ""
-  "d:/Documentos/Mecanica-Nao-Linear-e-Caos/main.tex" 1796984542 16029 7fe26c9a6f83d48b83cccc2511a33481 ""
-  "main.aux" 1796984548 3209 b8c27a37801c006374356037ae00d0ef "pdflatex"
-  "main.tex" 1796984542 16029 7fe26c9a6f83d48b83cccc2511a33481 ""
-  "main.toc" 1796984548 200 c280ec0697412848e095fde994b428c3 "pdflatex"
+  "d:/Documentos/Mecanica-Nao-Linear-e-Caos/main.tex" 1797073843 16823 2a3c93312b37666bb44e1373692db3e6 ""
+  "main.aux" 1797073845 3319 78564126c2d69bb419e8f7d917f3052e "pdflatex"
+  "main.tex" 1797073843 16823 2a3c93312b37666bb44e1373692db3e6 ""
+  "main.toc" 1797073845 269 32cba985d4614a89ab80421608ef9a63 "pdflatex"
   (generated)
   "main.aux"
   "main.log"
