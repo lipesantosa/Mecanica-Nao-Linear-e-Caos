@@ -2,4 +2,5 @@
 \contentsline {section}{\numberline {1}Introdução}{2}{}%
 \contentsline {section}{\numberline {2}Questões}{2}{}%
 \contentsline {section}{\numberline {3}Respostas}{4}{}%
-\contentsline {section}{\numberline {4}Considerações finais}{8}{}%
+\contentsline {section}{\numberline {4}Considerações finais}{10}{}%
+\contentsline {section}{Referências}{10}{}%

@@ -9,6 +9,9 @@
 \usepackage{booktabs}
 \usepackage{subcaption}
 \usepackage{url}
+\usepackage[alf]{abntex2cite} 
+\usepackage{indentfirst}
+\setlength{\parindent}{1.25cm}
 
 \geometry{
     left=3cm,
@@ -26,25 +29,26 @@
 \begin{titlepage}
     \begin{center}
 
-        UNIVERSIDADE ESTADUAL DO SUDOESTE DA BAHIA
+        \textbf{UNIVERSIDADE ESTADUAL DO SUDOESTE DA BAHIA}
 
-        DEPARTAMENTO DE CIÊNCIAS EXATAS E TECNOLÓGICAS
+        \textbf{DEPARTAMENTO DE CIÊNCIAS EXATAS E TECNOLÓGICAS}
 
-        CURSO DE LICENCIATURA EM FÍSICA
-
-        \vspace{5cm}
-
-        FELIPE SANTOS ARAUJO
+        \textbf{CURSO DE LICENCIATURA EM FÍSICA}
 
         \vspace{5cm}
 
-        \textbf{AVALIAÇÃO III UNIDADE}
+        \textbf{FELIPE SANTOS ARAUJO}
+
+        \vspace{5cm}
+
+        \textbf{AVALIAÇÃO III UNIDADE: \\ 
+        MECÂNICA NÃO LINEAR E CAOS}
 
         \vfill
 
-        VITÓRIA DA CONQUISTA, BA
+        \textbf{VITÓRIA DA CONQUISTA, BA}
 
-        2026
+        \textbf{2026}
 
     \end{center}
 \end{titlepage}
@@ -56,11 +60,12 @@
 \begin{titlepage}
     \begin{center}
 
-        FELIPE SANTOS ARAUJO
+        \textbf{FELIPE SANTOS ARAUJO}
 
         \vspace{5cm}
 
-        \textbf{AVALIAÇÃO III UNIDADE}
+        \textbf{AVALIAÇÃO III UNIDADE: \\
+        MECÂNICA NÃO LINEAR E CAOS}
 
     \end{center}
 
@@ -81,9 +86,9 @@
     \vfill
 
     \begin{center}
-        VITÓRIA DA CONQUISTA, BA
+        \textbf{VITÓRIA DA CONQUISTA, BA}
 
-        2026
+        \textbf{2026}
     \end{center}
 
 \end{titlepage}
@@ -99,7 +104,9 @@
 
 \section{Introdução}
 
-O presente relatório tem como objetivo trazer o desenvolvimento das questões atribuídas para um trabalho computacional acerca do conteúdo de \textit{Mecânica Não Linear e Caos} na disciplina de \textit{Mecânica Clássica II}. Os códigos utilizados para a resolução das questões foram feitos na linguagem Python a partir da biblioteca \textit{matplotlib}, e estão disponíveis no repositório do GitHub do autor, no seguinte endereço: \url{https://github.com/lipesantosa/Mecanica-Nao-Linear-e-Caos}.\\
+O presente relatório tem como objetivo trazer o desenvolvimento das questões atribuídas para um trabalho computacional acerca do conteúdo de \textit{Mecânica Não Linear e Caos} na disciplina de \textit{Mecânica Clássica II}. Como livro texto de referência, foi utilizado o livro \textit{Mecânica Clássica} de John R. Taylor \cite{taylor2013mecanica}.\par
+
+Os códigos utilizados para a resolução das questões foram feitos na linguagem Python \cite{python} a partir da biblioteca \textit{matplotlib}, e estão disponíveis no repositório do GitHub do autor, no seguinte endereço: \url{https://github.com/lipesantosa/Mecanica-Nao-Linear-e-Caos}.\\
 
 \section{Questões}
 
@@ -164,16 +171,18 @@ O presente relatório tem como objetivo trazer o desenvolvimento das questões a
 \textbf{1. (a) } De fato o gráfico se assemelha ao da figura da questão.
 \begin{figure}[!htb]
     \centering
-    \includegraphics[width=0.6\linewidth]{Images/1a.png}
     \caption{Gráfico da solução da equação diferencial para a questão 1(a).}
+    \includegraphics[width=0.6\linewidth]{Images/1a.png}
+    \caption*{\footnotesize Fonte: Elaborado pelo autor (2026).}
     \label{fig:1a}
 \end{figure}
 \par
 \textbf{(b)} Note que independente da condição inicial que impomos, todas as soluções tendem para o mesmo atrator periódico.
 \begin{figure}[!htb]
     \centering
-    \includegraphics[width=0.6\linewidth]{Images/1b.png}
     \caption{Gráfico da solução da equação diferencial para a questão 1(b).}
+    \includegraphics[width=0.6\linewidth]{Images/1b.png}
+    \caption*{\footnotesize Fonte: Elaborado pelo autor (2026).}
     \label{fig:1b}
 \end{figure}
 \newpage
@@ -181,16 +190,18 @@ O presente relatório tem como objetivo trazer o desenvolvimento das questões a
 \noindent\textbf{3. (a)} 
 \begin{figure}[!htb]
     \centering
-    \includegraphics[width=0.6\linewidth]{Images/3a.png}
     \caption{Gráfico da solução da equação diferencial para a questão 3(a).}
+    \includegraphics[width=0.6\linewidth]{Images/3a.png}
+    \caption*{\footnotesize Fonte: Elaborado pelo autor (2026).}
     \label{fig:3a}
 \end{figure}
 \par
 \textbf{(b)} Após o transiente inicial, o movimento do pêndulo converge para um atrator periódico de período $T=2$. Observa-se que o comportamento da solução se repete após duas unidades de tempo, indicando a estabilização do regime oscilatório de longo prazo. Contudo, para essa afirmação, só o gráfico não é suficiente, é necessário uma comparação numérica para analisar o padrão (feita no código).
 \begin{figure}[!htb]
     \centering
-    \includegraphics[width=0.6\linewidth]{Images/3b.png}
     \caption{Gráfico da solução da equação diferencial para a questão 3(b).}
+    \includegraphics[width=0.6\linewidth]{Images/3b.png}
+    \caption*{\footnotesize Fonte: Elaborado pelo autor (2026).}
     \label{fig:3b}
 \end{figure}\\
 
@@ -216,20 +227,22 @@ O presente relatório tem como objetivo trazer o desenvolvimento das questões a
 \end{table}
 \begin{figure}[!htb]
     \centering
-    \includegraphics[width=0.6\linewidth]{Images/8a.png}
     \caption{Gráfico da solução da equação diferencial para a questão 8(a).}
+    \includegraphics[width=0.6\linewidth]{Images/8a.png}
     \label{fig:8a}
 \end{figure}\par
-\textbf{(b)} Note que inicialmente o movimento do pêndulo é dominado por um termo transiente. Contudo, essas oscilações tendem a a se estabilizar , se aproximando de um regime aparentemente periódico. Isso ocorre a partir da relação que o pêndulo estabelece com a força aplicada, gerando assim a captura de fase.
+\textbf{(b)} Note que inicialmente o movimento do pêndulo é dominado por um termo transiente. Contudo, essas oscilações tendem a a se estabilizar , se aproximando de um regime aparentemente periódico. Isso ocorre a partir da relação que o pêndulo estabelece com a força aplicada, gerando assim a captura de fase.\\ 
 
 \begin{figure}[!htb]
     \centering
-    \includegraphics[width=0.6\linewidth]{Images/8b.png}
     \caption{Gráfico da solução da equação diferencial para a questão 8(b).}
+    \includegraphics[width=0.6\linewidth]{Images/8b.png}
+    \caption*{\footnotesize Fonte: Elaborado pelo autor (2026).}
     \label{fig:8b}
 \end{figure} 
-
+\newpage
 \noindent\textbf{12.} Para $r=0.6$ (Tabela \ref{tab:val_r06} e da Figura \ref{fig:12a}) é possível observar que o mapa seno apresenta um comportamento transiente até o $t=4$, após o qual se estabiliza se mantendo em um ponto aproximadamente constante. Para $r=0.79$ (Tabela \ref{tab:val_r079} e Figura \ref{fig:12b}), a partir de $t=1$ o mapa apresenta um comportamento de período 2, ou seja, ele oscila entre dois valores distintos. Para $r=0.85$ (Tabela \ref{tab:val_r085} e Figura \ref{fig:12c}), o mapa apresenta um comportamento de período 4. Por fim, para $r=0.865$ (Tabela \ref{tab:val_r0865} e Figura \ref{fig:12d}), o mapa apresenta um comportamento caótico, ele não se estabiliza em nenhum ponto ou período específico, oscilando de forma aleatória entre diversos valores. \\
+
 \begin{table}[htbp]
     \centering
     \caption{Resultados do mapa logístico para diferentes valores de \(r\)}
@@ -342,15 +355,50 @@ O presente relatório tem como objetivo trazer o desenvolvimento das questões a
         \caption{\(r = 0,865\)}
         \label{fig:12d}
     \end{subfigure}
+    \caption*{\footnotesize Fonte: Elaborado pelo autor (2026).}
 \end{figure}
-\par
-
+\newpage
 \noindent\textbf{14. (a)} Usando o mapa logístico $x_{t+1} = r x_t (1 - x_t)$. As duas trajetórias tendem ao mesmo ponto fixo estável. Portanto, a diferença entre elas diminui com o tempo.\par
-\textbf{(b)} As trajetórias tendem ao mesmo ciclo de período 2. A diferença também diminui, embora os valores individuais oscilem entre dois estados. \par
-\textbf{(c)} O comportamento é caótico. Pequenas diferenças nas condições iniciais podem crescer rapidamente, evidenciando sensibilidade às condições iniciais.
+\textbf{(b)} As trajetórias tendem ao mesmo ciclo de período 2. A diferença também diminui. Contudo, os valores individuais oscilam entre dois estados. \par
+\textbf{(c)} O gráfico mostra que pequenas diferenças nas condições iniciais podem crescer rapidamente, evidenciando sensibilidade às condições iniciais. A diferença entre as duas trajetórias ao longo do parâmetro $t$ evidencia "aproximadamente" uma reta com inclinação positiva. O que dá essa inclinação é chamado de \textit{expoente de Lyapunov}, que se positivo, indica um regime caótico (Figura 7).\par
 
+\begin{figure}[htbp]
+    \centering
+    \caption{Evolução do logaritmo da diferença entre trajetórias para diferentes valores do parâmetro $r$ e condições iniciais.}
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{Images/14a.png}
+        \caption{$r=2{,}6$}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{Images/14b.png}
+        \caption{$r=3{,}3$}
+    \end{subfigure}
+
+    \vspace{0.4cm}
+
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{Images/14c1.png}
+        \caption{$r=3{,}6$, $x'_0=0{,}5$}
+    \end{subfigure}
+    \hfill
+    \begin{subfigure}{0.48\textwidth}
+        \centering
+        \includegraphics[width=\linewidth]{Images/14c2.png}
+        \caption{$r=3{,}6$, $x'_0=0{,}400001$}
+    \end{subfigure}
+    \caption*{\footnotesize Fonte: Elaborado pelo autor (2026).}
+    \label{fig:mapa_logistico_14}
+\end{figure}
+
+
+\newpage
 \section{Considerações finais}
-
 Ademais, esse trabalho permitiu a exploração de conceitos fundamentais da mecânica não linear e do caos, como a sensibilidade às condições iniciais, a existência de atratores e a captura de fase. Através da implementação computacional, foi possível visualizar e analisar o comportamento dinâmico dos sistemas não lineares, proporcionando uma compreensão mais profunda dos fenômenos estudados, em especial, o Pêndulo Amortecido Forçado (PAF).
 
+\addcontentsline{toc}{section}{Referências}
+\bibliography{refs}
 \end{document}
